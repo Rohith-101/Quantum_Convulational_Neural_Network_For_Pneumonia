@@ -1,0 +1,1 @@
+# Quantum_Convulational_Neural_Network_For_Pneumonia
